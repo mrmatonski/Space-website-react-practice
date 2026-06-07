@@ -1,0 +1,76 @@
+.space-section {
+  min-height: 100vh;
+  position: relative;
+
+  /* Background image */
+  background-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 5, 20, 0.75);
+}
+
+.content-container {
+  position: relative;
+  z-index: 2;
+
+  width: 90%;
+  max-width: 1400px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+}
+
+.info-card {
+  width: 40%;
+  padding: 2rem;
+
+  background: rgba(0, 20, 50, 0.35);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(0, 234, 255, 0.5);
+  border-radius: 15px;
+
+  box-shadow:
+    0 0 10px #00eaff,
+    0 0 20px rgba(0, 234, 255, 0.5);
+
+  color: white;
+}
+
+.info-card h2 {
+  margin-bottom: 1rem;
+  color: #00eaff;
+
+  text-shadow:
+    0 0 5px #00eaff,
+    0 0 10px #00eaff;
+}
+
+.info-card p {
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: column;
+    padding: 2rem 0;
+  }
+
+  .info-card {
+    width: 100%;
+  }
+}
